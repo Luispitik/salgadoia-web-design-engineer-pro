@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.brief/
+.env
+.env.local
+.env.*.local
+*.log
+.next/
+dist/
+build/
+.cache/
+test-preview*.html
+preview-*.html
