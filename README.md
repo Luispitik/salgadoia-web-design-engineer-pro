@@ -3,7 +3,8 @@
 Skill de Claude Code para construir webs y landings profesionales de principio a fin. Diseñada para usuarios sin conocimientos técnicos: el cliente describe su negocio, **previsualiza estilos en su navegador** y elige uno con un clic — la skill se encarga del resto (Next.js 16, diseño, animaciones, SEO, deploy).
 
 **Versión**: 1.0.0
-**Autor**: Ángel Aparicio · IA Masters Academy · salgadoia.com
+**Autores**: Luis Salgado · Ángel Aparicio
+**Marcas**: IA Masters Academy · salgadoia.com
 **Stack**: Next.js 16 · React 19 · Tailwind v4 · shadcn/ui · Framer Motion · Lenis · GSAP (opcional)
 
 ---
@@ -322,7 +323,7 @@ mi-cliente/
 
 ## Licencia
 
-MIT.
+MIT — © 2026 Luis Salgado y Ángel Aparicio.
 
 ---
 
@@ -332,5 +333,6 @@ Fusión de:
 - Pipeline AWWWARDS — 8 direcciones visuales narrativas y módulos de excelencia
 - Sistema mix-and-match — paletas, tipografías, layouts y build-log
 
-Built by **Ángel Aparicio** · **IA Masters Academy** · **salgadoia.com**.
+Built by **Luis Salgado** y **Ángel Aparicio**.
+Marcas asociadas: **IA Masters Academy** · **salgadoia.com**.
 Construido con Claude Opus 4.7. Pensado para que cualquier persona pueda diseñar como agencia.

@@ -661,4 +661,5 @@ Cuando necesites más detalle sobre un tema concreto, lee la referencia correspo
 ---
 
 > **Web Design Engineer Pro v1.0**
-> Built by Ángel Aparicio · IA Masters Academy · salgadoia.com
+> © 2026 Luis Salgado · Ángel Aparicio
+> IA Masters Academy · salgadoia.com
